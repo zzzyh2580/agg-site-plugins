@@ -1,0 +1,293 @@
+{
+  "schema": 1,
+  "generated": "2026-12-18 19:33:56",
+  "app_version": "3.0",
+  "sites": [
+    {
+      "key": "18j",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_18j.py",
+      "sha256": "294a949a905e10cf790b93f2c3ba6fe347715c0ec9f885555c71cfab56692332",
+      "url": "s_18j.py",
+      "domains": [
+        "18j.tv"
+      ],
+      "notes": "built from s_18j.py"
+    },
+    {
+      "key": "51cg1",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_91cg1.py",
+      "sha256": "9df1576d625a9131f147c522fff686444e56e8788a8a72e5e232923765036685",
+      "url": "s_91cg1.py",
+      "domains": [
+        "51cg1.com"
+      ],
+      "notes": "built from s_91cg1.py"
+    },
+    {
+      "key": "91cg1",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_91cg1.py",
+      "sha256": "9df1576d625a9131f147c522fff686444e56e8788a8a72e5e232923765036685",
+      "url": "s_91cg1.py",
+      "domains": [
+        "91cg1.com"
+      ],
+      "notes": "built from s_91cg1.py"
+    },
+    {
+      "key": "91porn",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_91porn.py",
+      "sha256": "d9daf3089f0daf6c458687f6b421e717a2d16e24f5fe0e2f987a0faf411b5e25",
+      "url": "s_91porn.py",
+      "domains": [
+        "91porn.com"
+      ],
+      "notes": "built from s_91porn.py"
+    },
+    {
+      "key": "91porna",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_91porna.py",
+      "sha256": "8af4ea3d58d9666f020b6373b54fe169c5718b32c4a84bcf1bf96c8dade37d56",
+      "url": "s_91porna.py",
+      "domains": [
+        "91porna.com"
+      ],
+      "notes": "built from s_91porna.py"
+    },
+    {
+      "key": "91porny",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_91porny.py",
+      "sha256": "4fb739e58db0d89969f604587a941936d467b26095d36ce1a279b41f935be850",
+      "url": "s_91porny.py",
+      "domains": [
+        "91porny.com"
+      ],
+      "notes": "built from s_91porny.py"
+    },
+    {
+      "key": "91quanji",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_91quanji.py",
+      "sha256": "b14cd4001ade719f88b062bb9ab0891988ea2cb3ee628ae3c1d3f61b2a93d592",
+      "url": "s_91quanji.py",
+      "domains": [
+        "91quanji.com"
+      ],
+      "notes": "built from s_91quanji.py"
+    },
+    {
+      "key": "aimeimei",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_aimeimei.py",
+      "sha256": "6e541acb679eb55755d3c91cd5ee7ef1f6e4e603bd7809d8a074e1293d736a09",
+      "url": "s_aimeimei.py",
+      "domains": [
+        "aimeimei520.com"
+      ],
+      "notes": "built from s_aimeimei.py"
+    },
+    {
+      "key": "eporner",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_eporner.py",
+      "sha256": "075b9e84592221672e135f45b293816e9f5cb6249b75bce19ed4b5213b96df42",
+      "url": "s_eporner.py",
+      "domains": [
+        "eporner.com"
+      ],
+      "notes": "built from s_eporner.py"
+    },
+    {
+      "key": "hstv",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_hstv.py",
+      "sha256": "e435e86948d4e1b5f6e9a9ca51e8942ad92ea7dae2c3885069b1a7476ff22c7a",
+      "url": "s_hstv.py",
+      "domains": [
+        "hstv.fun"
+      ],
+      "notes": "built from s_hstv.py"
+    },
+    {
+      "key": "huangguoai",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_huangguoai.py",
+      "sha256": "93c7d85ef5bd4269df98e17f3832a7d7c9a7c22b61e2a38a5ca8ac06e4a5e890",
+      "url": "s_huangguoai.py",
+      "domains": [
+        "huangguoai.com"
+      ],
+      "notes": "built from s_huangguoai.py"
+    },
+    {
+      "key": "jable",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_jable.py",
+      "sha256": "19a60b0b930be96aaacb9d797b67fbfeec6c9443dfe59236fe1239e377042859",
+      "url": "s_jable.py",
+      "domains": [
+        "jable.tv"
+      ],
+      "notes": "built from s_jable.py"
+    },
+    {
+      "key": "jksole",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_jksole.py",
+      "sha256": "f4ab1348ac2c6358536606667d98780ed1d337223d34e2b671f7bd10ba712eb4",
+      "url": "s_jksole.py",
+      "domains": [
+        "jksolsotoday.buzz"
+      ],
+      "notes": "built from s_jksole.py"
+    },
+    {
+      "key": "jvlook",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_jvlook.py",
+      "sha256": "9d83c800744bdde76db49d7cf7daf3204dc724886216d4b1af793534c04d3645",
+      "url": "s_jvlook.py",
+      "domains": [
+        "jvlook.com"
+      ],
+      "notes": "built from s_jvlook.py"
+    },
+    {
+      "key": "madou",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_madou.py",
+      "sha256": "dde72a0cadef0368bf76d8daec4289e42b1085b59f972cd59e6a38493c62421d",
+      "url": "s_madou.py",
+      "domains": [
+        "madou.lat"
+      ],
+      "notes": "built from s_madou.py"
+    },
+    {
+      "key": "missav",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_missav.py",
+      "sha256": "df73307c911dc5cb0f6dd82eb86cddb2c28de92a71d5e013f95cf73f4c1edebb",
+      "url": "s_missav.py",
+      "domains": [
+        "missav.media"
+      ],
+      "notes": "built from s_missav.py"
+    },
+    {
+      "key": "mogu",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_mogu.py",
+      "sha256": "414a9cd9def81a5616237453b58afc522c89bc9d05b3c93c0b0e04890a21b417",
+      "url": "s_mogu.py",
+      "domains": [
+        "mgsp.vip"
+      ],
+      "notes": "built from s_mogu.py"
+    },
+    {
+      "key": "mrds",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_mrds.py",
+      "sha256": "18c00d7689939e618ea3145b54bb802a2e71c4d37b42bfa81e21e7bb6f53f17b",
+      "url": "s_mrds.py",
+      "domains": [
+        "mrds.com"
+      ],
+      "notes": "built from s_mrds.py"
+    },
+    {
+      "key": "nnl942",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_nnl942.py",
+      "sha256": "0be7c76ad3c05e8031b031e9e7303c7c99901521bb708bff1c30ddf8c931af31",
+      "url": "s_nnl942.py",
+      "domains": [
+        "nnl942.top"
+      ],
+      "notes": "built from s_nnl942.py"
+    },
+    {
+      "key": "papalah",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_papalah.py",
+      "sha256": "e61cda5287078b1358c0513ff0bdcc29f75a9eda7957f4947eaa35bf5219ab9b",
+      "url": "s_papalah.py",
+      "domains": [
+        "papalah.com"
+      ],
+      "notes": "built from s_papalah.py"
+    },
+    {
+      "key": "tg",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_tg.py",
+      "sha256": "b5e96949fb5e6ad395192190b15cf185ccac1de6c506c92d11929db92c2e48fc",
+      "url": "s_tg.py",
+      "domains": [],
+      "notes": "built from s_tg.py"
+    },
+    {
+      "key": "wocaose",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_wocaose.py",
+      "sha256": "f33be445886807fe9d2c9db917125776f869f9d702ed6574e8ea422eaf064d86",
+      "url": "s_wocaose.py",
+      "domains": [
+        "wocaose.com"
+      ],
+      "notes": "built from s_wocaose.py"
+    },
+    {
+      "key": "xvideos",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_xvideos.py",
+      "sha256": "9ffac505e62f6769657002321a5d142c71ac3d0962d4cab77a02de0968e0ac3c",
+      "url": "s_xvideos.py",
+      "domains": [
+        "xvideos.com"
+      ],
+      "notes": "built from s_xvideos.py"
+    },
+    {
+      "key": "yeshex",
+      "version": "1.0.0",
+      "min_app_version": "3.0.0",
+      "entry": "s_yeshex.py",
+      "sha256": "2293d1a2e6745b97db9eb93d00e34c3f9230a1cf03c0565bd4f09948029058f5",
+      "url": "s_yeshex.py",
+      "domains": [
+        "yesx.cc"
+      ],
+      "notes": "built from s_yeshex.py"
+    }
+  ]
+}
